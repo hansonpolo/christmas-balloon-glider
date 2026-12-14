@@ -34,4 +34,5 @@ python -m http.server 8000
 ## 说明
 
 - 单文件实现，`index.html` 内含全部逻辑与资源，Three.js（r128）从 cdnjs 加载，首次打开需要联网。
+- 场景中的 HD 模型（彩球、礼盒、拐杖糖、雪花、炸弹、冰霜蜂、树顶星、圣诞帽、围巾小人等 12 件）以 base64 内嵌的 Blender GLB 提供，解析失败时自动回退到几何体建模。
 - 部署在 GitHub Pages，`.nojekyll` 用于关闭 Jekyll 处理。
